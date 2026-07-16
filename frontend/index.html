@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Master Pro</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <h1>Java Master Pro</h1>
+        <p>Interactive Java Full Stack Learning Platform</p>
+        <nav>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#modules">Modules</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#editor">Code Editor</a>
+        </nav>
+        <form id="loginForm" class="login-form">
+          <h3>Student Login</h3>
+          <input id="username" placeholder="Username" />
+          <input id="password" type="password" placeholder="Password" />
+          <button type="submit">Login</button>
+        </form>
+        <textarea id="token" placeholder="JWT token will appear here"></textarea>
+      </aside>
+      <main class="content">
+        <section id="dashboard" class="card">
+          <h2>Welcome back, Learner</h2>
+          <p id="apiStatus">Loading dashboard...</p>
+          <p id="progressBox">Loading progress...</p>
+          <p id="quizBox">Loading quiz results...</p>
+          <p id="certificateBox">Loading certificate status...</p>
+          <p id="courseDetailsBox">Loading course details...</p>
+          <p id="profileBox">Loading profile...</p>
+          <ul id="courseListBox"><li>Loading courses...</li></ul>
+          <p>Your Java journey is 72% complete. Keep pushing through Spring Boot and JDBC.</p>
+          <div class="progress-grid">
+            <div>Modules Completed: <strong>4</strong></div>
+            <div>Remaining Topics: <strong>18</strong></div>
+            <div>Today's Progress: <strong>3 hrs</strong></div>
+            <div>Quiz Score: <strong>86%</strong></div>
+          </div>
+        </section>
+        <section id="modules" class="card">
+          <h2>Course Modules</h2>
+          <ul>
+            <li>Java Basics</li>
+            <li>OOP Concepts</li>
+            <li>Collections Framework</li>
+            <li>JDBC</li>
+            <li>Hibernate</li>
+            <li>Spring Boot</li>
+            <li>Frontend Essentials</li>
+          </ul>
+        </section>
+        <section id="quiz" class="card">
+          <h2>Quiz Spotlight</h2>
+          <p>What is JVM?</p>
+          <div class="choices">
+            <button>A) Java Variable Machine</button>
+            <button>B) Java Virtual Machine</button>
+            <button>C) Java Verified Machine</button>
+            <button>D) None</button>
+          </div>
+        </section>
+        <section id="editor" class="card">
+          <h2>Built-in Code Editor</h2>
+          <textarea>public class Main {\n    public static void main(String[] args) {\n        System.out.println("Hello Java");\n    }\n}</textarea>
+          <div class="actions">
+            <button>Compile</button>
+            <button>Run</button>
+            <button>Save</button>
+            <button>Clear</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Admin Panel</h2>
+          <form id="courseForm" class="login-form">
+            <input id="courseTitle" placeholder="Course Title" />
+            <input id="courseDescription" placeholder="Course Description" />
+            <button type="submit">Create Course</button>
+          </form>
+          <p id="adminStatus">Use this to add learning content.</p>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
